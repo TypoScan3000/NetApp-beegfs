@@ -1,10 +1,10 @@
 <a name="getting-started-guide-for-latest-netappeseriesbeegfsbeegfsclient-role"></a>
 # Getting Started Guide for beegfs_client
 
-The client role can be used to install the BeeGFS client on a node and, if requested, can mount one or more beeGFS file
+The client role can be used to install the BeeGFS client on a node and, if requested, can mount one or more BeeGFS file
 systems (or the same file system multiple times). The role can also unmount one or more BeeGFS file systems if
 requested. The following instructions will guide a user through creating the playbook, inventory, and host variables
-files neccesary to configure clients for access to their BeeGFS storage cluster.
+files necessary to configure clients for access to their BeeGFS storage cluster.
 
 <a name="requirements"></a>
 ## Requirements
@@ -24,7 +24,7 @@ updating the package.
 
 **IMPORTANT**: When using the BeeGFS client role to mount a BeeGFS filesystem backed by NetApp's shared-disk high
 availability solution, `sysSessionChecksEnabled` must be set to false in the `beegfs_client_config` for each mount
-point.This will prevent clients from reporting "remote I/O" errors if a storage service crashes and is restarted on
+point. This will prevent clients from reporting "remote I/O" errors if a storage service crashes and is restarted on
 another node. In addition, to prevent silent data corruption, `sysSessionChecksEnabled: false` must only be set when the
 underlying ext4/xfs filesystems used for BeeGFS management, metadata, and storage targets are mounted using the 'sync'
 option. By default, the beegfs_ha* roles in this collection mount targets in 'sync' mode, but there are options
@@ -55,8 +55,8 @@ For example:
 cd ~/<project_name>/beegfs_client
 ```
 
-If the `beegfs_client` directory does not exist, you can clone the playbooks files from NetApp's BeeGFS Collection by
-following the instructions from the BeeGFS HA building block [README]](../beegfs_ha_building_block/README.md#1-clone-the-playbooks-directory).
+If the `beegfs_client` directory does not exist, you can clone the playbook files from NetApp's BeeGFS Collection by
+following the instructions from the BeeGFS HA building block [README](../beegfs_ha_building_block/README.md#1-clone-the-playbooks-directory).
 
 <a name="create-or-update-client-host-variables"></a>
 ### 2. Create or Update Client Host Variables
@@ -83,7 +83,7 @@ fields. It is not recommended to store these credentials in plain text. Use
 <a name="create-or-update-the-playbook"></a>
 ### 5. Update the Playbook File
 
-From the `beegfs_client` directory, located the `beegfs_client_playbook.yml` playbook file. Review the playbook and, if
+From the `beegfs_client` directory, locate the `beegfs_client_playbook.yml` playbook file. Review the playbook and, if
 needed, update it according to your desired deployment settings.
 
 <a name="install-the-client-and-mount-beegfs"></a>

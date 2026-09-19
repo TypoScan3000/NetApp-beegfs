@@ -50,7 +50,7 @@ secure environment, the supplied passwords should not be stored in plain text. U
 
 #### NetApp Verified Architecture (NVA)
 
-Standard BeeGFS configurations that are optimized to meet the performance requirements of demanding workloads which defined in `NVA` [generations](https://docs.netapp.com/us-en/beegfs/beegfs-gens.html). Use one of the `gen` folders in `beegfs_on_netapp` folder to deploy a standard BeeGFS configuration for your system.
+Standard BeeGFS configurations that are optimized to meet the performance requirements of demanding workloads which are defined in `NVA` [generations](https://docs.netapp.com/us-en/beegfs/beegfs-gens.html). Use one of the `gen` folders in `beegfs_on_netapp` folder to deploy a standard BeeGFS configuration for your system.
 
 #### Custom Architecture
 

@@ -58,7 +58,7 @@ be released in different collection versions. The following subsections provide 
 ### Upgrade BeeGFS Collection
 
 For collection upgrades with access to [Ansible Galaxy](https://galaxy.ansible.com/netapp_eseries/beegfs), run the
-follow command.
+following command.
 
     ansible-galaxy collection install netapp_eseries.beegfs --upgrade
 
